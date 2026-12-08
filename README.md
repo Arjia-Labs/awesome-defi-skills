@@ -140,6 +140,12 @@ Autonomous crypto trading agent MCP server with:
 - **MEV protection** — private mempool routing on Ethereum
 - **Gasless swaps** on supported chains
 - Stop-loss execution, risk assessment, rebalancing
+### IMBA Wallet Agent MCP
+
+- **Repo:** [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) (MIT)
+- **Endpoints:** Keyless Docs MCP (`https://imbawallet.com/mcp/docs`), Ed25519 Prepaid Spend MCP (`https://imbawallet.com/mcp/spend`), OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`)
+- **Capabilities:** Spend USDT (TRC-20) from isolated prepaid agent balances on 3-D Secure virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and paid KYT address risk screening (`tron_usdt`, `eth`, `btc`) with zero crypto-withdrawal endpoints.
+- **Skill install:** `npx skills add IMBAwallet/agent-mcp --skill imba-agent`
 
 ---
 
