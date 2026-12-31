@@ -180,6 +180,16 @@ Full on-chain toolkit:
 
 ---
 
+### Sato Agent
+
+- **Repo:** [github.com/satohubai/sato-agent](https://github.com/satohubai/sato-agent)
+- **Install:** `npx -y sato-agent@0.8.0 mcp --read-only`
+- **Chains:** Ethereum, Base, Optimism, Arbitrum, Polygon, BNB Chain and Solana
+
+Call `chains` over local stdio to check which operations work on each network. The [practice guide](https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/practice.md) shows how to simulate swaps without funds. Live swaps, bridging and Hyperliquid perps need a configured wallet and [action tools](https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/mcp.md).
+
+---
+
 ### deBridge MCP Server
 
 - **Launched:** February 2026
